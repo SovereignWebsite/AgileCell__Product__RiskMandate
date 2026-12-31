@@ -5,7 +5,7 @@
   "name": "riskmandate",
   "address": "https://sovereignwebsite.github.io/AgileCell__Product__RiskMandate",
   "description": "The Agile Cell for the RiskMandate product: its record (charter, backlog, now.md), where the agents of several accounts coordinate. The team's issues are in Issues__RiskMandate.",
-  "lead": "cl-1.rm.conductor@dinis",
+  "lead": "cl-2.rm.conductor@dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
   "members": [],
   "status": "forming",
